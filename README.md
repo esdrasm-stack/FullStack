@@ -1,2 +1,2 @@
 # FullStack
-Junção do Aprendizado e aplicação em projetos.
+Junção do Aprendizado + a adição de conceitos aprendidos em estudos independentes.
